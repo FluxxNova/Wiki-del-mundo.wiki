@@ -2,7 +2,7 @@
 Ferra y mini Torr
 ======
 
-| Aqui va la foto |
+| Wiki-del-mundo/b06e0.jpg|
 | ------------- |
  Lore del bicho 
 
@@ -29,7 +29,7 @@ Elmo Luchas
 Siri
 ======
 
-| Aqui va la foto |
+| ![siri](/Wiki-del-mundo/b06e0.jpg)|
 | ------------- |
  Lore del bicho 
 
