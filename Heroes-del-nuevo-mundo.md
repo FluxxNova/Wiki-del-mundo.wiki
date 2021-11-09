@@ -8,9 +8,9 @@ Ferra y mini Torr
 
 | `Stats:` | Vida | Ataque | defensa | Inteligencia | Dank |
 | ------------- |:-------------:| -----:| -----:| -----:| -----:|
-|Forma base||||||
-|Forma Super||||||
-|Forma Final||||||
+|Forma base|1|1|1|1|1|
+|Forma Super|4|4|4|4|4|
+|Forma Final|7|7|7|7|7|
 
 Elmo Luchas
 ======
@@ -21,9 +21,9 @@ Elmo Luchas
 
 | `Stats:` | Vida | Ataque | defensa | Inteligencia | Dank |
 | ------------- |:-------------:| -----:| -----:| -----:| -----:|
-|Forma base||||||
-|Forma Super||||||
-|Forma Final||||||
+|Forma base|8|6|8|3|10|
+|Forma Super|15|7|18|3|45|
+|Forma Final|60|80|40|20|420|
 
 
 Siri
@@ -35,6 +35,6 @@ Siri
 
 | `Stats:` | Vida | Ataque | defensa | Inteligencia | Dank |
 | ------------- |:-------------:| -----:| -----:| -----:| -----:|
-|Forma base||||||
-|Forma Super||||||
-|Forma Final||||||
+|Forma base|∞|∞|∞|∞|∞|
+|Forma Super|por determinar|por determinar|por determinar|por determinar|por determinar|
+|Forma Final|por determinar|por determinar|por determinar|por determinar|por determinar|
